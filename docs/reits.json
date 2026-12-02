@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T07:04:54.798085+00:00",
+ "gerado_em": "2026-12-02T08:06:43.031427+00:00",
  "ust10y": 4.3,
  "ust10y_fonte": "manual",
  "premissas": {
@@ -14,7 +14,7 @@
   "ust10y_manual": 4.3
  },
  "saude": {
-  "validos": 48,
+  "validos": 47,
   "total": 50,
   "alertas": []
  },
@@ -263,25 +263,6 @@
    "payout_gaap": 160.54,
    "div_ebitda": null,
    "div_pl": 0.5259,
-   "payout_ffo": null,
-   "ust10y": 4.3,
-   "dy_liq": 3.59,
-   "spread": 0.83,
-   "armadilhas": [],
-   "veredito": "OBSERVAR",
-   "qtd": 0,
-   "valor_usd": 0
-  },
-  {
-   "ticker": "KIM",
-   "nome": "Kimco Realty",
-   "setor": "Varejo",
-   "preco": 25.18,
-   "dy": 5.13095,
-   "chg52w": 26.2367,
-   "payout_gaap": 99.35,
-   "div_ebitda": null,
-   "div_pl": 0.7877,
    "payout_ffo": null,
    "ust10y": 4.3,
    "dy_liq": 3.59,
@@ -957,6 +938,25 @@
    "payout_gaap": 97.18,
    "div_ebitda": null,
    "div_pl": 0.8051,
+   "payout_ffo": null,
+   "ust10y": 4.3,
+   "dy_liq": null,
+   "spread": null,
+   "armadilhas": [],
+   "veredito": "s/d",
+   "qtd": 0,
+   "valor_usd": 0
+  },
+  {
+   "ticker": "KIM",
+   "nome": "Kimco Realty",
+   "setor": "Varejo",
+   "preco": 25.18,
+   "dy": null,
+   "chg52w": null,
+   "payout_gaap": null,
+   "div_ebitda": null,
+   "div_pl": null,
    "payout_ffo": null,
    "ust10y": 4.3,
    "dy_liq": null,
