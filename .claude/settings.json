@@ -1,0 +1,53 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push * main)",
+      "Bash(git push * main *)",
+      "Bash(git push *:main*)",
+      "Bash(git push *refs/heads/main*)",
+      "Bash(git push *--force*)",
+      "Bash(git push -f *)",
+      "Bash(git push * -f*)",
+      "Bash(git push * +*)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
+      "Bash(git restore *)",
+      "Bash(git checkout -- *)",
+      "Bash(git checkout * -- *)",
+      "Bash(git checkout -f *)",
+      "Bash(git checkout .)",
+      "Bash(git stash drop *)",
+      "Bash(git stash clear *)",
+      "Bash(gh pr merge *)",
+      "Bash(gh workflow run *)",
+      "Bash(gh run rerun *)",
+      "Bash(gh api *merge*)",
+      "Bash(gh api *dispatches*)",
+      "mcp__*__merge_pull_request",
+      "mcp__*__actions_run_trigger",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/.claude/settings.json)",
+      "Edit(/.claude/settings.local.json)",
+      "Edit(/scripts/check.sh)",
+      "Edit(/.github/workflows/check.yml)",
+      "Edit(/tests/acceptance/**)",
+      "Edit(/data/history.jsonl)",
+      "Edit(/data/holdings.json)",
+      "Edit(/pipeline/analyze.py)",
+      "Edit(/pipeline/analyze_reits.py)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.sh"]
+          }
+        ]
+      }
+    ]
+  }
+}
