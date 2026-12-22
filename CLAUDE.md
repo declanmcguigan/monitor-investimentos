@@ -1,6 +1,6 @@
 # Monitor de investimentos
 
-Run `bash scripts/check.sh` before you call work done. It takes about a second and needs no network or key.
+Run `bash scripts/check.sh` before you call work done. It takes under a minute and needs no network or key. The acceptance tests in it need PyYAML.
 
 - Don't run `run.py` or `run_reits.py` with `--fixtures` in this checkout, although README.md and SETUP.md suggest it. They overwrite the real files in `docs/` and `data/` with sample data. `check.sh` and the `verify` skill run them in a temp copy.
 - Leave `docs/data.json`, `docs/history.json`, `docs/reits.json` and `data/history.jsonl` to the bot. `docs/` on `main` is the live site, so a merged change to them is published straight away.
