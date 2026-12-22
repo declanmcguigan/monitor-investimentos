@@ -15,8 +15,13 @@ permissions:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    environment: dados-bot      # guarda a BOT_DEPLOY_KEY; só a main pode usar
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Chave própria do bot: a proteção da main libera só ela.
+          # Sem a chave, o checkout volta a usar o GITHUB_TOKEN.
+          ssh-key: ${{ secrets.BOT_DEPLOY_KEY }}
 
       - uses: actions/setup-python@v5
         with:
