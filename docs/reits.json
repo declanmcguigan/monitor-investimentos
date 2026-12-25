@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T16:43:40.958528+00:00",
+ "gerado_em": "2026-12-25T17:18:01.929712+00:00",
  "ust10y": 5.04,
  "ust10y_fonte": "treasury",
  "premissas": {
@@ -14,7 +14,7 @@
   "ust10y_manual": 4.3
  },
  "saude": {
-  "validos": 48,
+  "validos": 47,
   "total": 50,
   "alertas": []
  },
@@ -832,25 +832,6 @@
    "valor_usd": 0
   },
   {
-   "ticker": "ELS",
-   "nome": "Equity LifeStyle",
-   "setor": "Comunidades",
-   "preco": 63.8,
-   "dy": 2.55386,
-   "chg52w": 3.3545,
-   "payout_gaap": 108.34,
-   "div_ebitda": null,
-   "div_pl": 1.8913,
-   "payout_ffo": null,
-   "ust10y": 5.04,
-   "dy_liq": 1.79,
-   "spread": -2.49,
-   "armadilhas": [],
-   "veredito": "CARO",
-   "qtd": 0,
-   "valor_usd": 0
-  },
-  {
    "ticker": "AMH",
    "nome": "American Homes 4 Rent",
    "setor": "Residencial",
@@ -957,6 +938,25 @@
    "payout_gaap": 97.18,
    "div_ebitda": null,
    "div_pl": 0.8051,
+   "payout_ffo": null,
+   "ust10y": 5.04,
+   "dy_liq": null,
+   "spread": null,
+   "armadilhas": [],
+   "veredito": "s/d",
+   "qtd": 0,
+   "valor_usd": 0
+  },
+  {
+   "ticker": "ELS",
+   "nome": "Equity LifeStyle",
+   "setor": "Comunidades",
+   "preco": 63.8,
+   "dy": null,
+   "chg52w": null,
+   "payout_gaap": null,
+   "div_ebitda": null,
+   "div_pl": null,
    "payout_ffo": null,
    "ust10y": 5.04,
    "dy_liq": null,
